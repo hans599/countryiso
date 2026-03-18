@@ -1,0 +1,35 @@
+## 目录结构
+countryiso/
+├── src/
+│   └── countryiso/
+│       ├── __init__.py
+│       ├── db.py
+│       └── databases/
+│           └── iso_3166-1.json
+├── tests/
+│   └── test_countryiso.py
+├── generate.py
+├── add_chinese_names.py
+├── pyproject.toml
+├── README.md
+├── README.zh-CN.md
+├── LICENSE
+
+
+## 构建
+```bash
+pip install --upgrade build twine
+python -m build
+```
+
+
+## 上传 PyPI
+```bash
+twine upload dist/*
+```
+
+## 验证
+```py
+import countryiso
+print(countryiso.__version__)
+```

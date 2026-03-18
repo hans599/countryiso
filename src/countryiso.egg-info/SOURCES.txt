@@ -1,0 +1,14 @@
+LICENSE.txt
+README.md
+pyproject.toml
+src/countryiso/__init__.py
+src/countryiso/db.py
+src/countryiso.egg-info/PKG-INFO
+src/countryiso.egg-info/SOURCES.txt
+src/countryiso.egg-info/dependency_links.txt
+src/countryiso.egg-info/requires.txt
+src/countryiso.egg-info/top_level.txt
+src/countryiso/databases/iso_3166-1.json
+src/countryiso/databases/iso_3166-2.json
+src/countryiso/databases/iso_3166-3.json
+tests/test_countries.py

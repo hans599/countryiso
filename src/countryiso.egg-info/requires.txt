@@ -1,0 +1,6 @@
+
+[dev]
+pandas
+pytest
+build
+twine

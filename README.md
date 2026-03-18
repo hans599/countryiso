@@ -1,4 +1,10 @@
-# countryiso
+🔘 [English](README.md) | 🔘 [中文](README.zh-CN.md)
+
+# Background
+In daily work, we often need to convert data exported from databases into business-friendly data for business teams.
+Backend data usually only contains country codes, while business users prefer to see country names.
+
+# Introduction
 A Python library for ISO 3166 country code lookup with Chinese names, supporting CRUD operations.
 
 ## Features
@@ -14,10 +20,11 @@ pip install countryiso
 ```
 
 ## Usage
+### Look up
 ```py
 import countryiso
 
-# Look up country
+ Look up country
 country = countryiso.countries.get(alpha2="CN")
 print(country.chinese_name)    # 中国
 print(country.alpha3)          # CHN
