@@ -1,0 +1,2180 @@
+{
+  "3166-1": [
+    {
+      "alpha_2": "AW",
+      "alpha_3": "ABW",
+      "flag": "🇦🇼",
+      "name": "Aruba",
+      "numeric": "533",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "AF",
+      "alpha_3": "AFG",
+      "flag": "🇦🇫",
+      "name": "Afghanistan",
+      "numeric": "004",
+      "official_name": "Islamic Republic of Afghanistan",
+      "chinese_name": "阿富汗"
+    },
+    {
+      "alpha_2": "AO",
+      "alpha_3": "AGO",
+      "flag": "🇦🇴",
+      "name": "Angola",
+      "numeric": "024",
+      "official_name": "Republic of Angola",
+      "chinese_name": "安哥拉"
+    },
+    {
+      "alpha_2": "AI",
+      "alpha_3": "AIA",
+      "flag": "🇦🇮",
+      "name": "Anguilla",
+      "numeric": "660",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "AX",
+      "alpha_3": "ALA",
+      "flag": "🇦🇽",
+      "name": "Åland Islands",
+      "numeric": "248",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "AL",
+      "alpha_3": "ALB",
+      "flag": "🇦🇱",
+      "name": "Albania",
+      "numeric": "008",
+      "official_name": "Republic of Albania",
+      "chinese_name": "阿尔巴尼亚"
+    },
+    {
+      "alpha_2": "AD",
+      "alpha_3": "AND",
+      "flag": "🇦🇩",
+      "name": "Andorra",
+      "numeric": "020",
+      "official_name": "Principality of Andorra",
+      "chinese_name": "安道尔"
+    },
+    {
+      "alpha_2": "AE",
+      "alpha_3": "ARE",
+      "flag": "🇦🇪",
+      "name": "United Arab Emirates",
+      "numeric": "784",
+      "chinese_name": "阿联酋"
+    },
+    {
+      "alpha_2": "AR",
+      "alpha_3": "ARG",
+      "flag": "🇦🇷",
+      "name": "Argentina",
+      "numeric": "032",
+      "official_name": "Argentine Republic",
+      "chinese_name": "阿根廷"
+    },
+    {
+      "alpha_2": "AM",
+      "alpha_3": "ARM",
+      "flag": "🇦🇲",
+      "name": "Armenia",
+      "numeric": "051",
+      "official_name": "Republic of Armenia",
+      "chinese_name": "亚美尼亚"
+    },
+    {
+      "alpha_2": "AS",
+      "alpha_3": "ASM",
+      "flag": "🇦🇸",
+      "name": "American Samoa",
+      "numeric": "016",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "AQ",
+      "alpha_3": "ATA",
+      "flag": "🇦🇶",
+      "name": "Antarctica",
+      "numeric": "010",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "TF",
+      "alpha_3": "ATF",
+      "flag": "🇹🇫",
+      "name": "French Southern Territories",
+      "numeric": "260",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "AG",
+      "alpha_3": "ATG",
+      "flag": "🇦🇬",
+      "name": "Antigua and Barbuda",
+      "numeric": "028",
+      "chinese_name": "安提瓜和巴布达"
+    },
+    {
+      "alpha_2": "AU",
+      "alpha_3": "AUS",
+      "flag": "🇦🇺",
+      "name": "Australia",
+      "numeric": "036",
+      "chinese_name": "澳大利亚"
+    },
+    {
+      "alpha_2": "AT",
+      "alpha_3": "AUT",
+      "flag": "🇦🇹",
+      "name": "Austria",
+      "numeric": "040",
+      "official_name": "Republic of Austria",
+      "chinese_name": "奥地利"
+    },
+    {
+      "alpha_2": "AZ",
+      "alpha_3": "AZE",
+      "flag": "🇦🇿",
+      "name": "Azerbaijan",
+      "numeric": "031",
+      "official_name": "Republic of Azerbaijan",
+      "chinese_name": "阿塞拜疆"
+    },
+    {
+      "alpha_2": "BI",
+      "alpha_3": "BDI",
+      "flag": "🇧🇮",
+      "name": "Burundi",
+      "numeric": "108",
+      "official_name": "Republic of Burundi",
+      "chinese_name": "布隆迪"
+    },
+    {
+      "alpha_2": "BE",
+      "alpha_3": "BEL",
+      "flag": "🇧🇪",
+      "name": "Belgium",
+      "numeric": "056",
+      "official_name": "Kingdom of Belgium",
+      "chinese_name": "比利时"
+    },
+    {
+      "alpha_2": "BJ",
+      "alpha_3": "BEN",
+      "flag": "🇧🇯",
+      "name": "Benin",
+      "numeric": "204",
+      "official_name": "Republic of Benin",
+      "chinese_name": "贝宁"
+    },
+    {
+      "alpha_2": "BQ",
+      "alpha_3": "BES",
+      "flag": "🇧🇶",
+      "name": "Bonaire, Sint Eustatius and Saba",
+      "numeric": "535",
+      "official_name": "Bonaire, Sint Eustatius and Saba",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "BF",
+      "alpha_3": "BFA",
+      "flag": "🇧🇫",
+      "name": "Burkina Faso",
+      "numeric": "854",
+      "chinese_name": "布基纳法索"
+    },
+    {
+      "alpha_2": "BD",
+      "alpha_3": "BGD",
+      "flag": "🇧🇩",
+      "name": "Bangladesh",
+      "numeric": "050",
+      "official_name": "People's Republic of Bangladesh",
+      "chinese_name": "孟加拉国"
+    },
+    {
+      "alpha_2": "BG",
+      "alpha_3": "BGR",
+      "flag": "🇧🇬",
+      "name": "Bulgaria",
+      "numeric": "100",
+      "official_name": "Republic of Bulgaria",
+      "chinese_name": "保加利亚"
+    },
+    {
+      "alpha_2": "BH",
+      "alpha_3": "BHR",
+      "flag": "🇧🇭",
+      "name": "Bahrain",
+      "numeric": "048",
+      "official_name": "Kingdom of Bahrain",
+      "chinese_name": "巴林"
+    },
+    {
+      "alpha_2": "BS",
+      "alpha_3": "BHS",
+      "flag": "🇧🇸",
+      "name": "Bahamas",
+      "numeric": "044",
+      "official_name": "Commonwealth of the Bahamas",
+      "chinese_name": "巴哈马"
+    },
+    {
+      "alpha_2": "BA",
+      "alpha_3": "BIH",
+      "flag": "🇧🇦",
+      "name": "Bosnia and Herzegovina",
+      "numeric": "070",
+      "official_name": "Republic of Bosnia and Herzegovina",
+      "chinese_name": "波黑"
+    },
+    {
+      "alpha_2": "BL",
+      "alpha_3": "BLM",
+      "flag": "🇧🇱",
+      "name": "Saint Barthélemy",
+      "numeric": "652",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "BY",
+      "alpha_3": "BLR",
+      "flag": "🇧🇾",
+      "name": "Belarus",
+      "numeric": "112",
+      "official_name": "Republic of Belarus",
+      "chinese_name": "白俄罗斯"
+    },
+    {
+      "alpha_2": "BZ",
+      "alpha_3": "BLZ",
+      "flag": "🇧🇿",
+      "name": "Belize",
+      "numeric": "084",
+      "chinese_name": "伯利兹"
+    },
+    {
+      "alpha_2": "BM",
+      "alpha_3": "BMU",
+      "flag": "🇧🇲",
+      "name": "Bermuda",
+      "numeric": "060",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "BO",
+      "alpha_3": "BOL",
+      "common_name": "Bolivia",
+      "flag": "🇧🇴",
+      "name": "Bolivia, Plurinational State of",
+      "numeric": "068",
+      "official_name": "Plurinational State of Bolivia",
+      "chinese_name": "玻利维亚"
+    },
+    {
+      "alpha_2": "BR",
+      "alpha_3": "BRA",
+      "flag": "🇧🇷",
+      "name": "Brazil",
+      "numeric": "076",
+      "official_name": "Federative Republic of Brazil",
+      "chinese_name": "巴西"
+    },
+    {
+      "alpha_2": "BB",
+      "alpha_3": "BRB",
+      "flag": "🇧🇧",
+      "name": "Barbados",
+      "numeric": "052",
+      "chinese_name": "巴巴多斯"
+    },
+    {
+      "alpha_2": "BN",
+      "alpha_3": "BRN",
+      "flag": "🇧🇳",
+      "name": "Brunei Darussalam",
+      "numeric": "096",
+      "chinese_name": "文莱"
+    },
+    {
+      "alpha_2": "BT",
+      "alpha_3": "BTN",
+      "flag": "🇧🇹",
+      "name": "Bhutan",
+      "numeric": "064",
+      "official_name": "Kingdom of Bhutan",
+      "chinese_name": "不丹"
+    },
+    {
+      "alpha_2": "BV",
+      "alpha_3": "BVT",
+      "flag": "🇧🇻",
+      "name": "Bouvet Island",
+      "numeric": "074",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "BW",
+      "alpha_3": "BWA",
+      "flag": "🇧🇼",
+      "name": "Botswana",
+      "numeric": "072",
+      "official_name": "Republic of Botswana",
+      "chinese_name": "博茨瓦纳"
+    },
+    {
+      "alpha_2": "CF",
+      "alpha_3": "CAF",
+      "flag": "🇨🇫",
+      "name": "Central African Republic",
+      "numeric": "140",
+      "chinese_name": "中非"
+    },
+    {
+      "alpha_2": "CA",
+      "alpha_3": "CAN",
+      "flag": "🇨🇦",
+      "name": "Canada",
+      "numeric": "124",
+      "chinese_name": "加拿大"
+    },
+    {
+      "alpha_2": "CC",
+      "alpha_3": "CCK",
+      "flag": "🇨🇨",
+      "name": "Cocos (Keeling) Islands",
+      "numeric": "166",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "CH",
+      "alpha_3": "CHE",
+      "flag": "🇨🇭",
+      "name": "Switzerland",
+      "numeric": "756",
+      "official_name": "Swiss Confederation",
+      "chinese_name": "瑞士"
+    },
+    {
+      "alpha_2": "CL",
+      "alpha_3": "CHL",
+      "flag": "🇨🇱",
+      "name": "Chile",
+      "numeric": "152",
+      "official_name": "Republic of Chile",
+      "chinese_name": "智利"
+    },
+    {
+      "alpha_2": "CN",
+      "alpha_3": "CHN",
+      "flag": "🇨🇳",
+      "name": "China",
+      "numeric": "156",
+      "official_name": "People's Republic of China",
+      "chinese_name": "中国"
+    },
+    {
+      "alpha_2": "CI",
+      "alpha_3": "CIV",
+      "flag": "🇨🇮",
+      "name": "Côte d'Ivoire",
+      "numeric": "384",
+      "official_name": "Republic of Côte d'Ivoire",
+      "chinese_name": "科特迪瓦"
+    },
+    {
+      "alpha_2": "CM",
+      "alpha_3": "CMR",
+      "flag": "🇨🇲",
+      "name": "Cameroon",
+      "numeric": "120",
+      "official_name": "Republic of Cameroon",
+      "chinese_name": "喀麦隆"
+    },
+    {
+      "alpha_2": "CD",
+      "alpha_3": "COD",
+      "flag": "🇨🇩",
+      "name": "Congo, The Democratic Republic of the",
+      "numeric": "180",
+      "chinese_name": "刚果民主共和国"
+    },
+    {
+      "alpha_2": "CG",
+      "alpha_3": "COG",
+      "flag": "🇨🇬",
+      "name": "Congo",
+      "numeric": "178",
+      "official_name": "Republic of the Congo",
+      "chinese_name": "刚果共和国"
+    },
+    {
+      "alpha_2": "CK",
+      "alpha_3": "COK",
+      "flag": "🇨🇰",
+      "name": "Cook Islands",
+      "numeric": "184",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "CO",
+      "alpha_3": "COL",
+      "flag": "🇨🇴",
+      "name": "Colombia",
+      "numeric": "170",
+      "official_name": "Republic of Colombia",
+      "chinese_name": "哥伦比亚"
+    },
+    {
+      "alpha_2": "KM",
+      "alpha_3": "COM",
+      "flag": "🇰🇲",
+      "name": "Comoros",
+      "numeric": "174",
+      "official_name": "Union of the Comoros",
+      "chinese_name": "科摩罗"
+    },
+    {
+      "alpha_2": "CV",
+      "alpha_3": "CPV",
+      "flag": "🇨🇻",
+      "name": "Cabo Verde",
+      "numeric": "132",
+      "official_name": "Republic of Cabo Verde",
+      "chinese_name": "佛得角"
+    },
+    {
+      "alpha_2": "CR",
+      "alpha_3": "CRI",
+      "flag": "🇨🇷",
+      "name": "Costa Rica",
+      "numeric": "188",
+      "official_name": "Republic of Costa Rica",
+      "chinese_name": "哥斯达黎加"
+    },
+    {
+      "alpha_2": "CU",
+      "alpha_3": "CUB",
+      "flag": "🇨🇺",
+      "name": "Cuba",
+      "numeric": "192",
+      "official_name": "Republic of Cuba",
+      "chinese_name": "古巴"
+    },
+    {
+      "alpha_2": "CW",
+      "alpha_3": "CUW",
+      "flag": "🇨🇼",
+      "name": "Curaçao",
+      "numeric": "531",
+      "official_name": "Curaçao",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "CX",
+      "alpha_3": "CXR",
+      "flag": "🇨🇽",
+      "name": "Christmas Island",
+      "numeric": "162",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "KY",
+      "alpha_3": "CYM",
+      "flag": "🇰🇾",
+      "name": "Cayman Islands",
+      "numeric": "136",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "CY",
+      "alpha_3": "CYP",
+      "flag": "🇨🇾",
+      "name": "Cyprus",
+      "numeric": "196",
+      "official_name": "Republic of Cyprus",
+      "chinese_name": "塞浦路斯"
+    },
+    {
+      "alpha_2": "CZ",
+      "alpha_3": "CZE",
+      "flag": "🇨🇿",
+      "name": "Czechia",
+      "numeric": "203",
+      "official_name": "Czech Republic",
+      "chinese_name": "捷克"
+    },
+    {
+      "alpha_2": "DE",
+      "alpha_3": "DEU",
+      "flag": "🇩🇪",
+      "name": "Germany",
+      "numeric": "276",
+      "official_name": "Federal Republic of Germany",
+      "chinese_name": "德国"
+    },
+    {
+      "alpha_2": "DJ",
+      "alpha_3": "DJI",
+      "flag": "🇩🇯",
+      "name": "Djibouti",
+      "numeric": "262",
+      "official_name": "Republic of Djibouti",
+      "chinese_name": "吉布提"
+    },
+    {
+      "alpha_2": "DM",
+      "alpha_3": "DMA",
+      "flag": "🇩🇲",
+      "name": "Dominica",
+      "numeric": "212",
+      "official_name": "Commonwealth of Dominica",
+      "chinese_name": "多米尼克"
+    },
+    {
+      "alpha_2": "DK",
+      "alpha_3": "DNK",
+      "flag": "🇩🇰",
+      "name": "Denmark",
+      "numeric": "208",
+      "official_name": "Kingdom of Denmark",
+      "chinese_name": "丹麦"
+    },
+    {
+      "alpha_2": "DO",
+      "alpha_3": "DOM",
+      "flag": "🇩🇴",
+      "name": "Dominican Republic",
+      "numeric": "214",
+      "chinese_name": "多米尼加"
+    },
+    {
+      "alpha_2": "DZ",
+      "alpha_3": "DZA",
+      "flag": "🇩🇿",
+      "name": "Algeria",
+      "numeric": "012",
+      "official_name": "People's Democratic Republic of Algeria",
+      "chinese_name": "阿尔及利亚"
+    },
+    {
+      "alpha_2": "EC",
+      "alpha_3": "ECU",
+      "flag": "🇪🇨",
+      "name": "Ecuador",
+      "numeric": "218",
+      "official_name": "Republic of Ecuador",
+      "chinese_name": "厄瓜多尔"
+    },
+    {
+      "alpha_2": "EG",
+      "alpha_3": "EGY",
+      "flag": "🇪🇬",
+      "name": "Egypt",
+      "numeric": "818",
+      "official_name": "Arab Republic of Egypt",
+      "chinese_name": "埃及"
+    },
+    {
+      "alpha_2": "ER",
+      "alpha_3": "ERI",
+      "flag": "🇪🇷",
+      "name": "Eritrea",
+      "numeric": "232",
+      "official_name": "the State of Eritrea",
+      "chinese_name": "厄立特里亚"
+    },
+    {
+      "alpha_2": "EH",
+      "alpha_3": "ESH",
+      "flag": "🇪🇭",
+      "name": "Western Sahara",
+      "numeric": "732",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "ES",
+      "alpha_3": "ESP",
+      "flag": "🇪🇸",
+      "name": "Spain",
+      "numeric": "724",
+      "official_name": "Kingdom of Spain",
+      "chinese_name": "西班牙"
+    },
+    {
+      "alpha_2": "EE",
+      "alpha_3": "EST",
+      "flag": "🇪🇪",
+      "name": "Estonia",
+      "numeric": "233",
+      "official_name": "Republic of Estonia",
+      "chinese_name": "爱沙尼亚"
+    },
+    {
+      "alpha_2": "ET",
+      "alpha_3": "ETH",
+      "flag": "🇪🇹",
+      "name": "Ethiopia",
+      "numeric": "231",
+      "official_name": "Federal Democratic Republic of Ethiopia",
+      "chinese_name": "埃塞俄比亚"
+    },
+    {
+      "alpha_2": "FI",
+      "alpha_3": "FIN",
+      "flag": "🇫🇮",
+      "name": "Finland",
+      "numeric": "246",
+      "official_name": "Republic of Finland",
+      "chinese_name": "芬兰"
+    },
+    {
+      "alpha_2": "FJ",
+      "alpha_3": "FJI",
+      "flag": "🇫🇯",
+      "name": "Fiji",
+      "numeric": "242",
+      "official_name": "Republic of Fiji",
+      "chinese_name": "斐济"
+    },
+    {
+      "alpha_2": "FK",
+      "alpha_3": "FLK",
+      "flag": "🇫🇰",
+      "name": "Falkland Islands (Malvinas)",
+      "numeric": "238",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "FR",
+      "alpha_3": "FRA",
+      "flag": "🇫🇷",
+      "name": "France",
+      "numeric": "250",
+      "official_name": "French Republic",
+      "chinese_name": "法国"
+    },
+    {
+      "alpha_2": "FO",
+      "alpha_3": "FRO",
+      "flag": "🇫🇴",
+      "name": "Faroe Islands",
+      "numeric": "234",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "FM",
+      "alpha_3": "FSM",
+      "flag": "🇫🇲",
+      "name": "Micronesia, Federated States of",
+      "numeric": "583",
+      "official_name": "Federated States of Micronesia",
+      "chinese_name": "密克罗尼西亚联邦"
+    },
+    {
+      "alpha_2": "GA",
+      "alpha_3": "GAB",
+      "flag": "🇬🇦",
+      "name": "Gabon",
+      "numeric": "266",
+      "official_name": "Gabonese Republic",
+      "chinese_name": "加蓬"
+    },
+    {
+      "alpha_2": "GB",
+      "alpha_3": "GBR",
+      "flag": "🇬🇧",
+      "name": "United Kingdom",
+      "numeric": "826",
+      "official_name": "United Kingdom of Great Britain and Northern Ireland",
+      "chinese_name": "英国"
+    },
+    {
+      "alpha_2": "GE",
+      "alpha_3": "GEO",
+      "flag": "🇬🇪",
+      "name": "Georgia",
+      "numeric": "268",
+      "chinese_name": "格鲁吉亚"
+    },
+    {
+      "alpha_2": "GG",
+      "alpha_3": "GGY",
+      "flag": "🇬🇬",
+      "name": "Guernsey",
+      "numeric": "831",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "GH",
+      "alpha_3": "GHA",
+      "flag": "🇬🇭",
+      "name": "Ghana",
+      "numeric": "288",
+      "official_name": "Republic of Ghana",
+      "chinese_name": "加纳"
+    },
+    {
+      "alpha_2": "GI",
+      "alpha_3": "GIB",
+      "flag": "🇬🇮",
+      "name": "Gibraltar",
+      "numeric": "292",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "GN",
+      "alpha_3": "GIN",
+      "flag": "🇬🇳",
+      "name": "Guinea",
+      "numeric": "324",
+      "official_name": "Republic of Guinea",
+      "chinese_name": "几内亚"
+    },
+    {
+      "alpha_2": "GP",
+      "alpha_3": "GLP",
+      "flag": "🇬🇵",
+      "name": "Guadeloupe",
+      "numeric": "312",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "GM",
+      "alpha_3": "GMB",
+      "flag": "🇬🇲",
+      "name": "Gambia",
+      "numeric": "270",
+      "official_name": "Republic of the Gambia",
+      "chinese_name": "冈比亚"
+    },
+    {
+      "alpha_2": "GW",
+      "alpha_3": "GNB",
+      "flag": "🇬🇼",
+      "name": "Guinea-Bissau",
+      "numeric": "624",
+      "official_name": "Republic of Guinea-Bissau",
+      "chinese_name": "几内亚比绍"
+    },
+    {
+      "alpha_2": "GQ",
+      "alpha_3": "GNQ",
+      "flag": "🇬🇶",
+      "name": "Equatorial Guinea",
+      "numeric": "226",
+      "official_name": "Republic of Equatorial Guinea",
+      "chinese_name": "赤道几内亚"
+    },
+    {
+      "alpha_2": "GR",
+      "alpha_3": "GRC",
+      "flag": "🇬🇷",
+      "name": "Greece",
+      "numeric": "300",
+      "official_name": "Hellenic Republic",
+      "chinese_name": "希腊"
+    },
+    {
+      "alpha_2": "GD",
+      "alpha_3": "GRD",
+      "flag": "🇬🇩",
+      "name": "Grenada",
+      "numeric": "308",
+      "chinese_name": "格林纳达"
+    },
+    {
+      "alpha_2": "GL",
+      "alpha_3": "GRL",
+      "flag": "🇬🇱",
+      "name": "Greenland",
+      "numeric": "304",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "GT",
+      "alpha_3": "GTM",
+      "flag": "🇬🇹",
+      "name": "Guatemala",
+      "numeric": "320",
+      "official_name": "Republic of Guatemala",
+      "chinese_name": "危地马拉"
+    },
+    {
+      "alpha_2": "GF",
+      "alpha_3": "GUF",
+      "flag": "🇬🇫",
+      "name": "French Guiana",
+      "numeric": "254",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "GU",
+      "alpha_3": "GUM",
+      "flag": "🇬🇺",
+      "name": "Guam",
+      "numeric": "316",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "GY",
+      "alpha_3": "GUY",
+      "flag": "🇬🇾",
+      "name": "Guyana",
+      "numeric": "328",
+      "official_name": "Republic of Guyana",
+      "chinese_name": "圭亚那"
+    },
+    {
+      "alpha_2": "HK",
+      "alpha_3": "HKG",
+      "flag": "🇭🇰",
+      "name": "Hong Kong",
+      "numeric": "344",
+      "official_name": "Hong Kong Special Administrative Region of China",
+      "chinese_name": "中国香港"
+    },
+    {
+      "alpha_2": "HM",
+      "alpha_3": "HMD",
+      "flag": "🇭🇲",
+      "name": "Heard Island and McDonald Islands",
+      "numeric": "334",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "HN",
+      "alpha_3": "HND",
+      "flag": "🇭🇳",
+      "name": "Honduras",
+      "numeric": "340",
+      "official_name": "Republic of Honduras",
+      "chinese_name": "洪都拉斯"
+    },
+    {
+      "alpha_2": "HR",
+      "alpha_3": "HRV",
+      "flag": "🇭🇷",
+      "name": "Croatia",
+      "numeric": "191",
+      "official_name": "Republic of Croatia",
+      "chinese_name": "克罗地亚"
+    },
+    {
+      "alpha_2": "HT",
+      "alpha_3": "HTI",
+      "flag": "🇭🇹",
+      "name": "Haiti",
+      "numeric": "332",
+      "official_name": "Republic of Haiti",
+      "chinese_name": "海地"
+    },
+    {
+      "alpha_2": "HU",
+      "alpha_3": "HUN",
+      "flag": "🇭🇺",
+      "name": "Hungary",
+      "numeric": "348",
+      "official_name": "Hungary",
+      "chinese_name": "匈牙利"
+    },
+    {
+      "alpha_2": "ID",
+      "alpha_3": "IDN",
+      "flag": "🇮🇩",
+      "name": "Indonesia",
+      "numeric": "360",
+      "official_name": "Republic of Indonesia",
+      "chinese_name": "印度尼西亚"
+    },
+    {
+      "alpha_2": "IM",
+      "alpha_3": "IMN",
+      "flag": "🇮🇲",
+      "name": "Isle of Man",
+      "numeric": "833",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "IN",
+      "alpha_3": "IND",
+      "flag": "🇮🇳",
+      "name": "India",
+      "numeric": "356",
+      "official_name": "Republic of India",
+      "chinese_name": "印度"
+    },
+    {
+      "alpha_2": "IO",
+      "alpha_3": "IOT",
+      "flag": "🇮🇴",
+      "name": "British Indian Ocean Territory",
+      "numeric": "086",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "IE",
+      "alpha_3": "IRL",
+      "flag": "🇮🇪",
+      "name": "Ireland",
+      "numeric": "372",
+      "chinese_name": "爱尔兰"
+    },
+    {
+      "alpha_2": "IR",
+      "alpha_3": "IRN",
+      "common_name": "Iran",
+      "flag": "🇮🇷",
+      "name": "Iran, Islamic Republic of",
+      "numeric": "364",
+      "official_name": "Islamic Republic of Iran",
+      "chinese_name": "伊朗"
+    },
+    {
+      "alpha_2": "IQ",
+      "alpha_3": "IRQ",
+      "flag": "🇮🇶",
+      "name": "Iraq",
+      "numeric": "368",
+      "official_name": "Republic of Iraq",
+      "chinese_name": "伊拉克"
+    },
+    {
+      "alpha_2": "IS",
+      "alpha_3": "ISL",
+      "flag": "🇮🇸",
+      "name": "Iceland",
+      "numeric": "352",
+      "official_name": "Republic of Iceland",
+      "chinese_name": "冰岛"
+    },
+    {
+      "alpha_2": "IL",
+      "alpha_3": "ISR",
+      "flag": "🇮🇱",
+      "name": "Israel",
+      "numeric": "376",
+      "official_name": "State of Israel",
+      "chinese_name": "以色列"
+    },
+    {
+      "alpha_2": "IT",
+      "alpha_3": "ITA",
+      "flag": "🇮🇹",
+      "name": "Italy",
+      "numeric": "380",
+      "official_name": "Italian Republic",
+      "chinese_name": "意大利"
+    },
+    {
+      "alpha_2": "JM",
+      "alpha_3": "JAM",
+      "flag": "🇯🇲",
+      "name": "Jamaica",
+      "numeric": "388",
+      "chinese_name": "牙买加"
+    },
+    {
+      "alpha_2": "JE",
+      "alpha_3": "JEY",
+      "flag": "🇯🇪",
+      "name": "Jersey",
+      "numeric": "832",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "JO",
+      "alpha_3": "JOR",
+      "flag": "🇯🇴",
+      "name": "Jordan",
+      "numeric": "400",
+      "official_name": "Hashemite Kingdom of Jordan",
+      "chinese_name": "约旦"
+    },
+    {
+      "alpha_2": "JP",
+      "alpha_3": "JPN",
+      "flag": "🇯🇵",
+      "name": "Japan",
+      "numeric": "392",
+      "chinese_name": "日本"
+    },
+    {
+      "alpha_2": "KZ",
+      "alpha_3": "KAZ",
+      "flag": "🇰🇿",
+      "name": "Kazakhstan",
+      "numeric": "398",
+      "official_name": "Republic of Kazakhstan",
+      "chinese_name": "哈萨克斯坦"
+    },
+    {
+      "alpha_2": "KE",
+      "alpha_3": "KEN",
+      "flag": "🇰🇪",
+      "name": "Kenya",
+      "numeric": "404",
+      "official_name": "Republic of Kenya",
+      "chinese_name": "肯尼亚"
+    },
+    {
+      "alpha_2": "KG",
+      "alpha_3": "KGZ",
+      "flag": "🇰🇬",
+      "name": "Kyrgyzstan",
+      "numeric": "417",
+      "official_name": "Kyrgyz Republic",
+      "chinese_name": "吉尔吉斯斯坦"
+    },
+    {
+      "alpha_2": "KH",
+      "alpha_3": "KHM",
+      "flag": "🇰🇭",
+      "name": "Cambodia",
+      "numeric": "116",
+      "official_name": "Kingdom of Cambodia",
+      "chinese_name": "柬埔寨"
+    },
+    {
+      "alpha_2": "KI",
+      "alpha_3": "KIR",
+      "flag": "🇰🇮",
+      "name": "Kiribati",
+      "numeric": "296",
+      "official_name": "Republic of Kiribati",
+      "chinese_name": "基里巴斯"
+    },
+    {
+      "alpha_2": "KN",
+      "alpha_3": "KNA",
+      "flag": "🇰🇳",
+      "name": "Saint Kitts and Nevis",
+      "numeric": "659",
+      "chinese_name": "圣基茨和尼维斯"
+    },
+    {
+      "alpha_2": "KR",
+      "alpha_3": "KOR",
+      "common_name": "South Korea",
+      "flag": "🇰🇷",
+      "name": "Korea, Republic of",
+      "numeric": "410",
+      "chinese_name": "韩国"
+    },
+    {
+      "alpha_2": "KW",
+      "alpha_3": "KWT",
+      "flag": "🇰🇼",
+      "name": "Kuwait",
+      "numeric": "414",
+      "official_name": "State of Kuwait",
+      "chinese_name": "科威特"
+    },
+    {
+      "alpha_2": "LA",
+      "alpha_3": "LAO",
+      "common_name": "Laos",
+      "flag": "🇱🇦",
+      "name": "Lao People's Democratic Republic",
+      "numeric": "418",
+      "chinese_name": "老挝"
+    },
+    {
+      "alpha_2": "LB",
+      "alpha_3": "LBN",
+      "flag": "🇱🇧",
+      "name": "Lebanon",
+      "numeric": "422",
+      "official_name": "Lebanese Republic",
+      "chinese_name": "黎巴嫩"
+    },
+    {
+      "alpha_2": "LR",
+      "alpha_3": "LBR",
+      "flag": "🇱🇷",
+      "name": "Liberia",
+      "numeric": "430",
+      "official_name": "Republic of Liberia",
+      "chinese_name": "利比里亚"
+    },
+    {
+      "alpha_2": "LY",
+      "alpha_3": "LBY",
+      "flag": "🇱🇾",
+      "name": "Libya",
+      "numeric": "434",
+      "official_name": "Libya",
+      "chinese_name": "利比亚"
+    },
+    {
+      "alpha_2": "LC",
+      "alpha_3": "LCA",
+      "flag": "🇱🇨",
+      "name": "Saint Lucia",
+      "numeric": "662",
+      "chinese_name": "圣卢西亚"
+    },
+    {
+      "alpha_2": "LI",
+      "alpha_3": "LIE",
+      "flag": "🇱🇮",
+      "name": "Liechtenstein",
+      "numeric": "438",
+      "official_name": "Principality of Liechtenstein",
+      "chinese_name": "列支敦士登"
+    },
+    {
+      "alpha_2": "LK",
+      "alpha_3": "LKA",
+      "flag": "🇱🇰",
+      "name": "Sri Lanka",
+      "numeric": "144",
+      "official_name": "Democratic Socialist Republic of Sri Lanka",
+      "chinese_name": "斯里兰卡"
+    },
+    {
+      "alpha_2": "LS",
+      "alpha_3": "LSO",
+      "flag": "🇱🇸",
+      "name": "Lesotho",
+      "numeric": "426",
+      "official_name": "Kingdom of Lesotho",
+      "chinese_name": "莱索托"
+    },
+    {
+      "alpha_2": "LT",
+      "alpha_3": "LTU",
+      "flag": "🇱🇹",
+      "name": "Lithuania",
+      "numeric": "440",
+      "official_name": "Republic of Lithuania",
+      "chinese_name": "立陶宛"
+    },
+    {
+      "alpha_2": "LU",
+      "alpha_3": "LUX",
+      "flag": "🇱🇺",
+      "name": "Luxembourg",
+      "numeric": "442",
+      "official_name": "Grand Duchy of Luxembourg",
+      "chinese_name": "卢森堡"
+    },
+    {
+      "alpha_2": "LV",
+      "alpha_3": "LVA",
+      "flag": "🇱🇻",
+      "name": "Latvia",
+      "numeric": "428",
+      "official_name": "Republic of Latvia",
+      "chinese_name": "拉脱维亚"
+    },
+    {
+      "alpha_2": "MO",
+      "alpha_3": "MAC",
+      "flag": "🇲🇴",
+      "name": "Macao",
+      "numeric": "446",
+      "official_name": "Macao Special Administrative Region of China",
+      "chinese_name": "中国澳门"
+    },
+    {
+      "alpha_2": "MF",
+      "alpha_3": "MAF",
+      "flag": "🇲🇫",
+      "name": "Saint Martin (French part)",
+      "numeric": "663",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "MA",
+      "alpha_3": "MAR",
+      "flag": "🇲🇦",
+      "name": "Morocco",
+      "numeric": "504",
+      "official_name": "Kingdom of Morocco",
+      "chinese_name": "摩洛哥"
+    },
+    {
+      "alpha_2": "MC",
+      "alpha_3": "MCO",
+      "flag": "🇲🇨",
+      "name": "Monaco",
+      "numeric": "492",
+      "official_name": "Principality of Monaco",
+      "chinese_name": "摩纳哥"
+    },
+    {
+      "alpha_2": "MD",
+      "alpha_3": "MDA",
+      "common_name": "Moldova",
+      "flag": "🇲🇩",
+      "name": "Moldova, Republic of",
+      "numeric": "498",
+      "official_name": "Republic of Moldova",
+      "chinese_name": "摩尔多瓦"
+    },
+    {
+      "alpha_2": "MG",
+      "alpha_3": "MDG",
+      "flag": "🇲🇬",
+      "name": "Madagascar",
+      "numeric": "450",
+      "official_name": "Republic of Madagascar",
+      "chinese_name": "马达加斯加"
+    },
+    {
+      "alpha_2": "MV",
+      "alpha_3": "MDV",
+      "flag": "🇲🇻",
+      "name": "Maldives",
+      "numeric": "462",
+      "official_name": "Republic of Maldives",
+      "chinese_name": "马尔代夫"
+    },
+    {
+      "alpha_2": "MX",
+      "alpha_3": "MEX",
+      "flag": "🇲🇽",
+      "name": "Mexico",
+      "numeric": "484",
+      "official_name": "United Mexican States",
+      "chinese_name": "墨西哥"
+    },
+    {
+      "alpha_2": "MH",
+      "alpha_3": "MHL",
+      "flag": "🇲🇭",
+      "name": "Marshall Islands",
+      "numeric": "584",
+      "official_name": "Republic of the Marshall Islands",
+      "chinese_name": "马绍尔群岛"
+    },
+    {
+      "alpha_2": "MK",
+      "alpha_3": "MKD",
+      "flag": "🇲🇰",
+      "name": "North Macedonia",
+      "numeric": "807",
+      "official_name": "Republic of North Macedonia",
+      "chinese_name": "北马其顿"
+    },
+    {
+      "alpha_2": "ML",
+      "alpha_3": "MLI",
+      "flag": "🇲🇱",
+      "name": "Mali",
+      "numeric": "466",
+      "official_name": "Republic of Mali",
+      "chinese_name": "马里"
+    },
+    {
+      "alpha_2": "MT",
+      "alpha_3": "MLT",
+      "flag": "🇲🇹",
+      "name": "Malta",
+      "numeric": "470",
+      "official_name": "Republic of Malta",
+      "chinese_name": "马耳他"
+    },
+    {
+      "alpha_2": "MM",
+      "alpha_3": "MMR",
+      "flag": "🇲🇲",
+      "name": "Myanmar",
+      "numeric": "104",
+      "official_name": "Republic of Myanmar",
+      "chinese_name": "缅甸"
+    },
+    {
+      "alpha_2": "ME",
+      "alpha_3": "MNE",
+      "flag": "🇲🇪",
+      "name": "Montenegro",
+      "numeric": "499",
+      "official_name": "Montenegro",
+      "chinese_name": "黑山"
+    },
+    {
+      "alpha_2": "MN",
+      "alpha_3": "MNG",
+      "flag": "🇲🇳",
+      "name": "Mongolia",
+      "numeric": "496",
+      "chinese_name": "蒙古"
+    },
+    {
+      "alpha_2": "MP",
+      "alpha_3": "MNP",
+      "flag": "🇲🇵",
+      "name": "Northern Mariana Islands",
+      "numeric": "580",
+      "official_name": "Commonwealth of the Northern Mariana Islands",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "MZ",
+      "alpha_3": "MOZ",
+      "flag": "🇲🇿",
+      "name": "Mozambique",
+      "numeric": "508",
+      "official_name": "Republic of Mozambique",
+      "chinese_name": "莫桑比克"
+    },
+    {
+      "alpha_2": "MR",
+      "alpha_3": "MRT",
+      "flag": "🇲🇷",
+      "name": "Mauritania",
+      "numeric": "478",
+      "official_name": "Islamic Republic of Mauritania",
+      "chinese_name": "毛里塔尼亚"
+    },
+    {
+      "alpha_2": "MS",
+      "alpha_3": "MSR",
+      "flag": "🇲🇸",
+      "name": "Montserrat",
+      "numeric": "500",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "MQ",
+      "alpha_3": "MTQ",
+      "flag": "🇲🇶",
+      "name": "Martinique",
+      "numeric": "474",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "MU",
+      "alpha_3": "MUS",
+      "flag": "🇲🇺",
+      "name": "Mauritius",
+      "numeric": "480",
+      "official_name": "Republic of Mauritius",
+      "chinese_name": "毛里求斯"
+    },
+    {
+      "alpha_2": "MW",
+      "alpha_3": "MWI",
+      "flag": "🇲🇼",
+      "name": "Malawi",
+      "numeric": "454",
+      "official_name": "Republic of Malawi",
+      "chinese_name": "马拉维"
+    },
+    {
+      "alpha_2": "MY",
+      "alpha_3": "MYS",
+      "flag": "🇲🇾",
+      "name": "Malaysia",
+      "numeric": "458",
+      "chinese_name": "马来西亚"
+    },
+    {
+      "alpha_2": "YT",
+      "alpha_3": "MYT",
+      "flag": "🇾🇹",
+      "name": "Mayotte",
+      "numeric": "175",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "NA",
+      "alpha_3": "NAM",
+      "flag": "🇳🇦",
+      "name": "Namibia",
+      "numeric": "516",
+      "official_name": "Republic of Namibia",
+      "chinese_name": "纳米比亚"
+    },
+    {
+      "alpha_2": "NC",
+      "alpha_3": "NCL",
+      "flag": "🇳🇨",
+      "name": "New Caledonia",
+      "numeric": "540",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "NE",
+      "alpha_3": "NER",
+      "flag": "🇳🇪",
+      "name": "Niger",
+      "numeric": "562",
+      "official_name": "Republic of the Niger",
+      "chinese_name": "尼日尔"
+    },
+    {
+      "alpha_2": "NF",
+      "alpha_3": "NFK",
+      "flag": "🇳🇫",
+      "name": "Norfolk Island",
+      "numeric": "574",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "NG",
+      "alpha_3": "NGA",
+      "flag": "🇳🇬",
+      "name": "Nigeria",
+      "numeric": "566",
+      "official_name": "Federal Republic of Nigeria",
+      "chinese_name": "尼日利亚"
+    },
+    {
+      "alpha_2": "NI",
+      "alpha_3": "NIC",
+      "flag": "🇳🇮",
+      "name": "Nicaragua",
+      "numeric": "558",
+      "official_name": "Republic of Nicaragua",
+      "chinese_name": "尼加拉瓜"
+    },
+    {
+      "alpha_2": "NU",
+      "alpha_3": "NIU",
+      "flag": "🇳🇺",
+      "name": "Niue",
+      "numeric": "570",
+      "official_name": "Niue",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "NL",
+      "alpha_3": "NLD",
+      "flag": "🇳🇱",
+      "name": "Netherlands",
+      "numeric": "528",
+      "official_name": "Kingdom of the Netherlands",
+      "chinese_name": "荷兰"
+    },
+    {
+      "alpha_2": "NO",
+      "alpha_3": "NOR",
+      "flag": "🇳🇴",
+      "name": "Norway",
+      "numeric": "578",
+      "official_name": "Kingdom of Norway",
+      "chinese_name": "挪威"
+    },
+    {
+      "alpha_2": "NP",
+      "alpha_3": "NPL",
+      "flag": "🇳🇵",
+      "name": "Nepal",
+      "numeric": "524",
+      "official_name": "Federal Democratic Republic of Nepal",
+      "chinese_name": "尼泊尔"
+    },
+    {
+      "alpha_2": "NR",
+      "alpha_3": "NRU",
+      "flag": "🇳🇷",
+      "name": "Nauru",
+      "numeric": "520",
+      "official_name": "Republic of Nauru",
+      "chinese_name": "瑙鲁"
+    },
+    {
+      "alpha_2": "NZ",
+      "alpha_3": "NZL",
+      "flag": "🇳🇿",
+      "name": "New Zealand",
+      "numeric": "554",
+      "chinese_name": "新西兰"
+    },
+    {
+      "alpha_2": "OM",
+      "alpha_3": "OMN",
+      "flag": "🇴🇲",
+      "name": "Oman",
+      "numeric": "512",
+      "official_name": "Sultanate of Oman",
+      "chinese_name": "阿曼"
+    },
+    {
+      "alpha_2": "PK",
+      "alpha_3": "PAK",
+      "flag": "🇵🇰",
+      "name": "Pakistan",
+      "numeric": "586",
+      "official_name": "Islamic Republic of Pakistan",
+      "chinese_name": "巴基斯坦"
+    },
+    {
+      "alpha_2": "PA",
+      "alpha_3": "PAN",
+      "flag": "🇵🇦",
+      "name": "Panama",
+      "numeric": "591",
+      "official_name": "Republic of Panama",
+      "chinese_name": "巴拿马"
+    },
+    {
+      "alpha_2": "PN",
+      "alpha_3": "PCN",
+      "flag": "🇵🇳",
+      "name": "Pitcairn",
+      "numeric": "612",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "PE",
+      "alpha_3": "PER",
+      "flag": "🇵🇪",
+      "name": "Peru",
+      "numeric": "604",
+      "official_name": "Republic of Peru",
+      "chinese_name": "秘鲁"
+    },
+    {
+      "alpha_2": "PH",
+      "alpha_3": "PHL",
+      "flag": "🇵🇭",
+      "name": "Philippines",
+      "numeric": "608",
+      "official_name": "Republic of the Philippines",
+      "chinese_name": "菲律宾"
+    },
+    {
+      "alpha_2": "PW",
+      "alpha_3": "PLW",
+      "flag": "🇵🇼",
+      "name": "Palau",
+      "numeric": "585",
+      "official_name": "Republic of Palau",
+      "chinese_name": "帕劳"
+    },
+    {
+      "alpha_2": "PG",
+      "alpha_3": "PNG",
+      "flag": "🇵🇬",
+      "name": "Papua New Guinea",
+      "numeric": "598",
+      "official_name": "Independent State of Papua New Guinea",
+      "chinese_name": "巴布亚新几内亚"
+    },
+    {
+      "alpha_2": "PL",
+      "alpha_3": "POL",
+      "flag": "🇵🇱",
+      "name": "Poland",
+      "numeric": "616",
+      "official_name": "Republic of Poland",
+      "chinese_name": "波兰"
+    },
+    {
+      "alpha_2": "PR",
+      "alpha_3": "PRI",
+      "flag": "🇵🇷",
+      "name": "Puerto Rico",
+      "numeric": "630",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "KP",
+      "alpha_3": "PRK",
+      "common_name": "North Korea",
+      "flag": "🇰🇵",
+      "name": "Korea, Democratic People's Republic of",
+      "numeric": "408",
+      "official_name": "Democratic People's Republic of Korea",
+      "chinese_name": "朝鲜"
+    },
+    {
+      "alpha_2": "PT",
+      "alpha_3": "PRT",
+      "flag": "🇵🇹",
+      "name": "Portugal",
+      "numeric": "620",
+      "official_name": "Portuguese Republic",
+      "chinese_name": "葡萄牙"
+    },
+    {
+      "alpha_2": "PY",
+      "alpha_3": "PRY",
+      "flag": "🇵🇾",
+      "name": "Paraguay",
+      "numeric": "600",
+      "official_name": "Republic of Paraguay",
+      "chinese_name": "巴拉圭"
+    },
+    {
+      "alpha_2": "PS",
+      "alpha_3": "PSE",
+      "flag": "🇵🇸",
+      "name": "Palestine, State of",
+      "numeric": "275",
+      "official_name": "the State of Palestine",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "PF",
+      "alpha_3": "PYF",
+      "flag": "🇵🇫",
+      "name": "French Polynesia",
+      "numeric": "258",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "QA",
+      "alpha_3": "QAT",
+      "flag": "🇶🇦",
+      "name": "Qatar",
+      "numeric": "634",
+      "official_name": "State of Qatar",
+      "chinese_name": "卡塔尔"
+    },
+    {
+      "alpha_2": "RE",
+      "alpha_3": "REU",
+      "flag": "🇷🇪",
+      "name": "Réunion",
+      "numeric": "638",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "RO",
+      "alpha_3": "ROU",
+      "flag": "🇷🇴",
+      "name": "Romania",
+      "numeric": "642",
+      "chinese_name": "罗马尼亚"
+    },
+    {
+      "alpha_2": "RU",
+      "alpha_3": "RUS",
+      "flag": "🇷🇺",
+      "name": "Russian Federation",
+      "numeric": "643",
+      "chinese_name": "俄罗斯"
+    },
+    {
+      "alpha_2": "RW",
+      "alpha_3": "RWA",
+      "flag": "🇷🇼",
+      "name": "Rwanda",
+      "numeric": "646",
+      "official_name": "Rwandese Republic",
+      "chinese_name": "卢旺达"
+    },
+    {
+      "alpha_2": "SA",
+      "alpha_3": "SAU",
+      "flag": "🇸🇦",
+      "name": "Saudi Arabia",
+      "numeric": "682",
+      "official_name": "Kingdom of Saudi Arabia",
+      "chinese_name": "沙特阿拉伯"
+    },
+    {
+      "alpha_2": "SD",
+      "alpha_3": "SDN",
+      "flag": "🇸🇩",
+      "name": "Sudan",
+      "numeric": "729",
+      "official_name": "Republic of the Sudan",
+      "chinese_name": "苏丹"
+    },
+    {
+      "alpha_2": "SN",
+      "alpha_3": "SEN",
+      "flag": "🇸🇳",
+      "name": "Senegal",
+      "numeric": "686",
+      "official_name": "Republic of Senegal",
+      "chinese_name": "塞内加尔"
+    },
+    {
+      "alpha_2": "SG",
+      "alpha_3": "SGP",
+      "flag": "🇸🇬",
+      "name": "Singapore",
+      "numeric": "702",
+      "official_name": "Republic of Singapore",
+      "chinese_name": "新加坡"
+    },
+    {
+      "alpha_2": "GS",
+      "alpha_3": "SGS",
+      "flag": "🇬🇸",
+      "name": "South Georgia and the South Sandwich Islands",
+      "numeric": "239",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "SH",
+      "alpha_3": "SHN",
+      "flag": "🇸🇭",
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "numeric": "654",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "SJ",
+      "alpha_3": "SJM",
+      "flag": "🇸🇯",
+      "name": "Svalbard and Jan Mayen",
+      "numeric": "744",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "SB",
+      "alpha_3": "SLB",
+      "flag": "🇸🇧",
+      "name": "Solomon Islands",
+      "numeric": "090",
+      "chinese_name": "所罗门群岛"
+    },
+    {
+      "alpha_2": "SL",
+      "alpha_3": "SLE",
+      "flag": "🇸🇱",
+      "name": "Sierra Leone",
+      "numeric": "694",
+      "official_name": "Republic of Sierra Leone",
+      "chinese_name": "塞拉利昂"
+    },
+    {
+      "alpha_2": "SV",
+      "alpha_3": "SLV",
+      "flag": "🇸🇻",
+      "name": "El Salvador",
+      "numeric": "222",
+      "official_name": "Republic of El Salvador",
+      "chinese_name": "萨尔瓦多"
+    },
+    {
+      "alpha_2": "SM",
+      "alpha_3": "SMR",
+      "flag": "🇸🇲",
+      "name": "San Marino",
+      "numeric": "674",
+      "official_name": "Republic of San Marino",
+      "chinese_name": "圣马力诺"
+    },
+    {
+      "alpha_2": "SO",
+      "alpha_3": "SOM",
+      "flag": "🇸🇴",
+      "name": "Somalia",
+      "numeric": "706",
+      "official_name": "Federal Republic of Somalia",
+      "chinese_name": "索马里"
+    },
+    {
+      "alpha_2": "PM",
+      "alpha_3": "SPM",
+      "flag": "🇵🇲",
+      "name": "Saint Pierre and Miquelon",
+      "numeric": "666",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "RS",
+      "alpha_3": "SRB",
+      "flag": "🇷🇸",
+      "name": "Serbia",
+      "numeric": "688",
+      "official_name": "Republic of Serbia",
+      "chinese_name": "塞尔维亚"
+    },
+    {
+      "alpha_2": "SS",
+      "alpha_3": "SSD",
+      "flag": "🇸🇸",
+      "name": "South Sudan",
+      "numeric": "728",
+      "official_name": "Republic of South Sudan",
+      "chinese_name": "南苏丹"
+    },
+    {
+      "alpha_2": "ST",
+      "alpha_3": "STP",
+      "flag": "🇸🇹",
+      "name": "Sao Tome and Principe",
+      "numeric": "678",
+      "official_name": "Democratic Republic of Sao Tome and Principe",
+      "chinese_name": "圣多美和普林西比"
+    },
+    {
+      "alpha_2": "SR",
+      "alpha_3": "SUR",
+      "flag": "🇸🇷",
+      "name": "Suriname",
+      "numeric": "740",
+      "official_name": "Republic of Suriname",
+      "chinese_name": "苏里南"
+    },
+    {
+      "alpha_2": "SK",
+      "alpha_3": "SVK",
+      "flag": "🇸🇰",
+      "name": "Slovakia",
+      "numeric": "703",
+      "official_name": "Slovak Republic",
+      "chinese_name": "斯洛伐克"
+    },
+    {
+      "alpha_2": "SI",
+      "alpha_3": "SVN",
+      "flag": "🇸🇮",
+      "name": "Slovenia",
+      "numeric": "705",
+      "official_name": "Republic of Slovenia",
+      "chinese_name": "斯洛文尼亚"
+    },
+    {
+      "alpha_2": "SE",
+      "alpha_3": "SWE",
+      "flag": "🇸🇪",
+      "name": "Sweden",
+      "numeric": "752",
+      "official_name": "Kingdom of Sweden",
+      "chinese_name": "瑞典"
+    },
+    {
+      "alpha_2": "SZ",
+      "alpha_3": "SWZ",
+      "flag": "🇸🇿",
+      "name": "Eswatini",
+      "numeric": "748",
+      "official_name": "Kingdom of Eswatini",
+      "chinese_name": "斯威士兰"
+    },
+    {
+      "alpha_2": "SX",
+      "alpha_3": "SXM",
+      "flag": "🇸🇽",
+      "name": "Sint Maarten (Dutch part)",
+      "numeric": "534",
+      "official_name": "Sint Maarten (Dutch part)",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "SC",
+      "alpha_3": "SYC",
+      "flag": "🇸🇨",
+      "name": "Seychelles",
+      "numeric": "690",
+      "official_name": "Republic of Seychelles",
+      "chinese_name": "塞舌尔"
+    },
+    {
+      "alpha_2": "SY",
+      "alpha_3": "SYR",
+      "common_name": "Syria",
+      "flag": "🇸🇾",
+      "name": "Syrian Arab Republic",
+      "numeric": "760",
+      "chinese_name": "叙利亚"
+    },
+    {
+      "alpha_2": "TC",
+      "alpha_3": "TCA",
+      "flag": "🇹🇨",
+      "name": "Turks and Caicos Islands",
+      "numeric": "796",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "TD",
+      "alpha_3": "TCD",
+      "flag": "🇹🇩",
+      "name": "Chad",
+      "numeric": "148",
+      "official_name": "Republic of Chad",
+      "chinese_name": "乍得"
+    },
+    {
+      "alpha_2": "TG",
+      "alpha_3": "TGO",
+      "flag": "🇹🇬",
+      "name": "Togo",
+      "numeric": "768",
+      "official_name": "Togolese Republic",
+      "chinese_name": "多哥"
+    },
+    {
+      "alpha_2": "TH",
+      "alpha_3": "THA",
+      "flag": "🇹🇭",
+      "name": "Thailand",
+      "numeric": "764",
+      "official_name": "Kingdom of Thailand",
+      "chinese_name": "泰国"
+    },
+    {
+      "alpha_2": "TJ",
+      "alpha_3": "TJK",
+      "flag": "🇹🇯",
+      "name": "Tajikistan",
+      "numeric": "762",
+      "official_name": "Republic of Tajikistan",
+      "chinese_name": "塔吉克斯坦"
+    },
+    {
+      "alpha_2": "TK",
+      "alpha_3": "TKL",
+      "flag": "🇹🇰",
+      "name": "Tokelau",
+      "numeric": "772",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "TM",
+      "alpha_3": "TKM",
+      "flag": "🇹🇲",
+      "name": "Turkmenistan",
+      "numeric": "795",
+      "chinese_name": "土库曼斯坦"
+    },
+    {
+      "alpha_2": "TL",
+      "alpha_3": "TLS",
+      "flag": "🇹🇱",
+      "name": "Timor-Leste",
+      "numeric": "626",
+      "official_name": "Democratic Republic of Timor-Leste",
+      "chinese_name": "东帝汶"
+    },
+    {
+      "alpha_2": "TO",
+      "alpha_3": "TON",
+      "flag": "🇹🇴",
+      "name": "Tonga",
+      "numeric": "776",
+      "official_name": "Kingdom of Tonga",
+      "chinese_name": "汤加"
+    },
+    {
+      "alpha_2": "TT",
+      "alpha_3": "TTO",
+      "flag": "🇹🇹",
+      "name": "Trinidad and Tobago",
+      "numeric": "780",
+      "official_name": "Republic of Trinidad and Tobago",
+      "chinese_name": "特立尼达和多巴哥"
+    },
+    {
+      "alpha_2": "TN",
+      "alpha_3": "TUN",
+      "flag": "🇹🇳",
+      "name": "Tunisia",
+      "numeric": "788",
+      "official_name": "Republic of Tunisia",
+      "chinese_name": "突尼斯"
+    },
+    {
+      "alpha_2": "TR",
+      "alpha_3": "TUR",
+      "flag": "🇹🇷",
+      "name": "Türkiye",
+      "numeric": "792",
+      "official_name": "Republic of Türkiye",
+      "chinese_name": "土耳其"
+    },
+    {
+      "alpha_2": "TV",
+      "alpha_3": "TUV",
+      "flag": "🇹🇻",
+      "name": "Tuvalu",
+      "numeric": "798",
+      "chinese_name": "图瓦卢"
+    },
+    {
+      "alpha_2": "TW",
+      "alpha_3": "TWN",
+      "common_name": "Taiwan",
+      "flag": "🇹🇼",
+      "name": "Taiwan, Province of China",
+      "numeric": "158",
+      "official_name": "Taiwan, Province of China",
+      "chinese_name": "中国台湾"
+    },
+    {
+      "alpha_2": "TZ",
+      "alpha_3": "TZA",
+      "common_name": "Tanzania",
+      "flag": "🇹🇿",
+      "name": "Tanzania, United Republic of",
+      "numeric": "834",
+      "official_name": "United Republic of Tanzania",
+      "chinese_name": "坦桑尼亚"
+    },
+    {
+      "alpha_2": "UG",
+      "alpha_3": "UGA",
+      "flag": "🇺🇬",
+      "name": "Uganda",
+      "numeric": "800",
+      "official_name": "Republic of Uganda",
+      "chinese_name": "乌干达"
+    },
+    {
+      "alpha_2": "UA",
+      "alpha_3": "UKR",
+      "flag": "🇺🇦",
+      "name": "Ukraine",
+      "numeric": "804",
+      "chinese_name": "乌克兰"
+    },
+    {
+      "alpha_2": "UM",
+      "alpha_3": "UMI",
+      "flag": "🇺🇲",
+      "name": "United States Minor Outlying Islands",
+      "numeric": "581",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "UY",
+      "alpha_3": "URY",
+      "flag": "🇺🇾",
+      "name": "Uruguay",
+      "numeric": "858",
+      "official_name": "Eastern Republic of Uruguay",
+      "chinese_name": "乌拉圭"
+    },
+    {
+      "alpha_2": "US",
+      "alpha_3": "USA",
+      "flag": "🇺🇸",
+      "name": "United States",
+      "numeric": "840",
+      "official_name": "United States of America",
+      "chinese_name": "美国"
+    },
+    {
+      "alpha_2": "UZ",
+      "alpha_3": "UZB",
+      "flag": "🇺🇿",
+      "name": "Uzbekistan",
+      "numeric": "860",
+      "official_name": "Republic of Uzbekistan",
+      "chinese_name": "乌兹别克斯坦"
+    },
+    {
+      "alpha_2": "VA",
+      "alpha_3": "VAT",
+      "flag": "🇻🇦",
+      "name": "Holy See (Vatican City State)",
+      "numeric": "336",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "VC",
+      "alpha_3": "VCT",
+      "flag": "🇻🇨",
+      "name": "Saint Vincent and the Grenadines",
+      "numeric": "670",
+      "chinese_name": "圣文森特和格林纳丁斯"
+    },
+    {
+      "alpha_2": "VE",
+      "alpha_3": "VEN",
+      "common_name": "Venezuela",
+      "flag": "🇻🇪",
+      "name": "Venezuela, Bolivarian Republic of",
+      "numeric": "862",
+      "official_name": "Bolivarian Republic of Venezuela",
+      "chinese_name": "委内瑞拉"
+    },
+    {
+      "alpha_2": "VG",
+      "alpha_3": "VGB",
+      "flag": "🇻🇬",
+      "name": "Virgin Islands, British",
+      "numeric": "092",
+      "official_name": "British Virgin Islands",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "VI",
+      "alpha_3": "VIR",
+      "flag": "🇻🇮",
+      "name": "Virgin Islands, U.S.",
+      "numeric": "850",
+      "official_name": "Virgin Islands of the United States",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "VN",
+      "alpha_3": "VNM",
+      "common_name": "Vietnam",
+      "flag": "🇻🇳",
+      "name": "Viet Nam",
+      "numeric": "704",
+      "official_name": "Socialist Republic of Viet Nam",
+      "chinese_name": "越南"
+    },
+    {
+      "alpha_2": "VU",
+      "alpha_3": "VUT",
+      "flag": "🇻🇺",
+      "name": "Vanuatu",
+      "numeric": "548",
+      "official_name": "Republic of Vanuatu",
+      "chinese_name": "瓦努阿图"
+    },
+    {
+      "alpha_2": "WF",
+      "alpha_3": "WLF",
+      "flag": "🇼🇫",
+      "name": "Wallis and Futuna",
+      "numeric": "876",
+      "chinese_name": ""
+    },
+    {
+      "alpha_2": "WS",
+      "alpha_3": "WSM",
+      "flag": "🇼🇸",
+      "name": "Samoa",
+      "numeric": "882",
+      "official_name": "Independent State of Samoa",
+      "chinese_name": "萨摩亚"
+    },
+    {
+      "alpha_2": "YE",
+      "alpha_3": "YEM",
+      "flag": "🇾🇪",
+      "name": "Yemen",
+      "numeric": "887",
+      "official_name": "Republic of Yemen",
+      "chinese_name": "也门"
+    },
+    {
+      "alpha_2": "ZA",
+      "alpha_3": "ZAF",
+      "flag": "🇿🇦",
+      "name": "South Africa",
+      "numeric": "710",
+      "official_name": "Republic of South Africa",
+      "chinese_name": "南非"
+    },
+    {
+      "alpha_2": "ZM",
+      "alpha_3": "ZMB",
+      "flag": "🇿🇲",
+      "name": "Zambia",
+      "numeric": "894",
+      "official_name": "Republic of Zambia",
+      "chinese_name": "赞比亚"
+    },
+    {
+      "alpha_2": "ZW",
+      "alpha_3": "ZWE",
+      "flag": "🇿🇼",
+      "name": "Zimbabwe",
+      "numeric": "716",
+      "official_name": "Republic of Zimbabwe",
+      "chinese_name": "津巴布韦"
+    }
+  ]
+}
