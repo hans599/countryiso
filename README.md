@@ -34,7 +34,7 @@ print(country.official_name)   # People's Republic of China
 print(country.flag)            # 🇨🇳
 ```
 
-## CRUD Example
+### CRUD Example
 ```py
 
 from countryiso import Country
@@ -57,3 +57,9 @@ updated = countryiso.countries.update(new_country, chinese_name="测试国")
 countryiso.countries.remove(updated)
 
 ```
+
+
+## Acknowledgements
+
+- Special thanks to [pycountry](https://pypi.org/project/pycountry/) for inspiring the code structure and implementation approach.
+- Gratitude to the [iso-codes](https://salsa.debian.org/iso-codes-team/iso-codes) project for their continuous contribution and maintenance of country code data, which serves as the foundation for this library.

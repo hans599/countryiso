@@ -55,3 +55,9 @@ updated = countryiso.countries.update(new_country, chinese_name="测试国")
 # 删除
 countryiso.countries.remove(updated)
 ```
+
+
+## 致谢
+
+- 感谢 [pycountry](https://pypi.org/project/pycountry/) 提供的代码构建思路。
+- 感谢 [iso-codes](https://salsa.debian.org/iso-codes-team/iso-codes) 项目对各种国家代码数据的持续贡献与维护，本项目的基础数据源自于此。
